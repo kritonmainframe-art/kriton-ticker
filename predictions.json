@@ -1,0 +1,66 @@
+{
+ "fansFrom": 15,
+ "hide": [],
+ "weeks": [
+  {"gw": 11, "guest": "Cold Palmer", "loops": ["loops/gw11", "loops/gw11-guest"], "games": [
+    {"id": "mancity-fulham", "h": "Man City", "a": "Fulham", "ft": [1, 1], "p": {"l": [1, 5], "t": [4, 0], "g": [0, 6]}},
+    {"id": "villa-sunderland", "h": "Villa", "a": "Sunderland", "ft": [0, 0], "p": {"l": [2, 0], "t": [1, 2], "g": [1, 1]}},
+    {"id": "bournemouth-forest", "h": "Bournemouth", "a": "Forest", "ft": [2, 0], "p": {"l": [2, 1], "t": [6, 0], "g": [2, 0]}},
+    {"id": "chelsea-leeds", "h": "Chelsea", "a": "Leeds", "ft": [1, 4], "p": {"l": [2, 1], "t": [1, 1], "g": [9, 0]}},
+    {"id": "coventry-palace", "h": "Coventry", "a": "Palace", "ft": [3, 2], "p": {"l": [2, 1], "t": [4, 0], "g": [1, 2]}},
+    {"id": "spurs-ipswich", "h": "Spurs", "a": "Ipswich", "ft": [2, 0], "p": {"l": [2, 0], "t": [0, 1], "g": [2, 2]}},
+    {"id": "newcastle-arsenal", "h": "Newcastle", "a": "Arsenal", "ft": [2, 2], "p": {"l": [1, 2], "t": [3, 0], "g": [5, 0]}},
+    {"id": "hull-brighton", "h": "Hull", "a": "Brighton", "ft": [2, 0], "p": {"l": [0, 2], "t": [2, 0], "g": [0, 1]}},
+    {"id": "liverpool-manutd", "h": "Liverpool", "a": "Man Utd", "ft": [4, 0], "p": {"l": [2, 1], "t": [1, 1], "g": [0, 0]}},
+    {"id": "brentford-everton", "h": "Brentford", "a": "Everton", "ft": [4, 0], "p": {"l": [1, 1], "t": [0, 3], "g": [3, 1]}}
+  ]},
+  {"gw": 12, "guest": "Poch", "loops": ["loops/gw12", "loops/gw12-guest"], "games": [
+    {"id": "forest-chelsea", "h": "Forest", "a": "Chelsea", "ft": [3, 2], "p": {"l": [1, 1], "t": [0, 3], "g": [1, 1]}},
+    {"id": "leeds-coventry", "h": "Leeds", "a": "Coventry", "ft": [3, 0], "p": {"l": [2, 1], "t": [2, 3], "g": [2, 0]}},
+    {"id": "manutd-brentford", "h": "Man Utd", "a": "Brentford", "ft": [0, 4], "p": {"l": [2, 1], "t": [0, 7], "g": [0, 4]}},
+    {"id": "ipswich-villa", "h": "Ipswich", "a": "Villa", "ft": [2, 2], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 2]}},
+    {"id": "everton-liverpool", "h": "Everton", "a": "Liverpool", "ft": [1, 1], "p": {"l": [1, 2], "t": [3, 0], "g": [1, 2]}},
+    {"id": "brighton-newcastle", "h": "Brighton", "a": "Newcastle", "ft": [0, 1], "p": {"l": [2, 1], "t": [0, 2], "g": [2, 0]}},
+    {"id": "palace-hull", "h": "Palace", "a": "Hull", "ft": [2, 3], "p": {"l": [2, 1], "t": [1, 3], "g": [1, 1]}},
+    {"id": "fulham-bournemouth", "h": "Fulham", "a": "Bournemouth", "ft": [1, 2], "p": {"l": [1, 1], "t": [1, 2], "g": [1, 1]}},
+    {"id": "sunderland-spurs", "h": "Sunderland", "a": "Spurs", "ft": [0, 2], "p": {"l": [1, 2], "t": [2, 0], "g": [0, 1]}},
+    {"id": "arsenal-mancity", "h": "Arsenal", "a": "Man City", "ft": [2, 2], "p": {"l": [2, 1], "t": [0, 3], "g": [1, 1]}}
+  ]},
+  {"gw": 13, "guest": "Shearer", "loops": ["loops/gw13", "loops/gw13-guest"], "games": [
+    {"id": "coventry-ipswich", "h": "Coventry", "a": "Ipswich", "ft": [2, 0], "p": {"l": [2, 1], "t": [3, 1], "g": [1, 1]}},
+    {"id": "chelsea-palace", "h": "Chelsea", "a": "Palace", "ft": [2, 1], "p": {"l": [2, 0], "t": [2, 1], "g": [3, 0]}},
+    {"id": "hull-forest", "h": "Hull", "a": "Forest", "ft": [1, 1], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}},
+    {"id": "liverpool-sunderland", "h": "Liverpool", "a": "Sunderland", "ft": [2, 1], "p": {"l": [3, 0], "t": [0, 0], "g": [5, 0]}},
+    {"id": "mancity-leeds", "h": "Man City", "a": "Leeds", "ft": [2, 0], "p": {"l": [1, 4], "t": [3, 0], "g": [2, 2]}},
+    {"id": "villa-everton", "h": "Villa", "a": "Everton", "ft": [2, 1], "p": {"l": [1, 1], "t": [2, 0], "g": [1, 0]}},
+    {"id": "bournemouth-brighton", "h": "Bournemouth", "a": "Brighton", "ft": [0, 0], "p": {"l": [2, 1], "t": [3, 0], "g": [2, 1]}},
+    {"id": "brentford-arsenal", "h": "Brentford", "a": "Arsenal", "ft": [1, 1], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}},
+    {"id": "newcastle-manutd", "h": "Newcastle", "a": "Man Utd", "ft": [2, 1], "p": {"l": [2, 0], "t": [7, 1], "g": [6, 0]}},
+    {"id": "spurs-fulham", "h": "Spurs", "a": "Fulham", "ft": [1, 1], "p": {"l": [2, 1], "t": [0, 1], "g": [2, 2]}}
+  ]},
+  {"gw": 14, "guest": "Arteta", "loops": ["loops/gw14", "loops/gw14-guest"], "games": [
+    {"id": "chelsea-liverpool", "h": "Chelsea", "a": "Liverpool", "ft": [3, 0], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}},
+    {"id": "villa-palace", "h": "Villa", "a": "Palace", "ft": [3, 3], "p": {"l": [2, 0], "t": [3, 0], "g": [2, 1]}},
+    {"id": "bournemouth-hull", "h": "Bournemouth", "a": "Hull", "ft": [0, 2], "p": {"l": [2, 0], "t": [2, 1], "g": [3, 1]}},
+    {"id": "leeds-ipswich", "h": "Leeds", "a": "Ipswich", "ft": [2, 1], "p": {"l": [2, 0], "t": [0, 2], "g": [2, 1]}},
+    {"id": "manutd-coventry", "h": "Man Utd", "a": "Coventry", "ft": [3, 1], "p": {"l": [2, 1], "t": [0, 6], "g": [1, 2]}},
+    {"id": "forest-brighton", "h": "Forest", "a": "Brighton", "ft": [0, 0], "p": {"l": [1, 1], "t": [2, 1], "g": [0, 1]}},
+    {"id": "brentford-mancity", "h": "Brentford", "a": "Man City", "ft": [1, 1], "p": {"l": [4, 1], "t": [0, 3], "g": [2, 2]}},
+    {"id": "everton-fulham", "h": "Everton", "a": "Fulham", "ft": [2, 2], "p": {"l": [1, 1], "t": [2, 0], "g": [1, 0]}},
+    {"id": "newcastle-sunderland", "h": "Newcastle", "a": "Sunderland", "ft": [0, 1], "p": {"l": [2, 0], "t": [1, 0], "g": [2, 1]}},
+    {"id": "spurs-arsenal", "h": "Spurs", "a": "Arsenal", "ft": [1, 1], "p": {"l": [1, 2], "t": [2, 0], "g": [0, 5]}}
+  ]},
+  {"gw": 15, "guest": null, "games": [
+    {"id": "fulham-brentford", "h": "Fulham", "a": "Brentford", "ko": "2026-12-12T15:00:00Z", "ft": null, "p": null},
+    {"id": "ipswich-newcastle", "h": "Ipswich", "a": "Newcastle", "ko": "2026-12-12T15:00:00Z", "ft": null, "p": null},
+    {"id": "liverpool-leeds", "h": "Liverpool", "a": "Leeds", "ko": "2026-12-12T15:00:00Z", "ft": null, "p": null},
+    {"id": "mancity-chelsea", "h": "Man City", "a": "Chelsea", "ko": "2026-12-12T17:30:00Z", "ft": null, "p": null},
+    {"id": "arsenal-bournemouth", "h": "Arsenal", "a": "Bournemouth", "ko": "2026-12-13T14:00:00Z", "ft": null, "p": null},
+    {"id": "brighton-everton", "h": "Brighton", "a": "Everton", "ko": "2026-12-13T14:00:00Z", "ft": null, "p": null},
+    {"id": "sunderland-forest", "h": "Sunderland", "a": "Forest", "ko": "2026-12-13T14:00:00Z", "ft": null, "p": null},
+    {"id": "coventry-villa", "h": "Coventry", "a": "Villa", "ko": "2026-12-13T16:30:00Z", "ft": null, "p": null},
+    {"id": "palace-manutd", "h": "Palace", "a": "Man Utd", "ko": "2026-12-13T19:00:00Z", "ft": null, "p": null},
+    {"id": "hull-spurs", "h": "Hull", "a": "Spurs", "ko": "2026-12-14T20:00:00Z", "ft": null, "p": null}
+  ]}
+ ]
+}
