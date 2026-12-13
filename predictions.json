@@ -59,7 +59,7 @@
     {"id": "brighton-everton", "h": "Brighton", "a": "Everton", "ko": "2026-12-13T14:00:00Z", "ft": [2, 1], "p": {"l": [2, 0], "t": [0, 1], "g": [2, 1]}},
     {"id": "sunderland-forest", "h": "Sunderland", "a": "Forest", "ko": "2026-12-13T14:00:00Z", "ft": [2, 2], "p": {"l": [1, 1], "t": [2, 0], "g": [1, 0]}},
     {"id": "coventry-villa", "h": "Coventry", "a": "Villa", "ko": "2026-12-13T16:30:00Z", "ft": [0, 6], "p": {"l": [1, 2], "t": [2, 1], "g": [1, 2]}},
-    {"id": "palace-manutd", "h": "Palace", "a": "Man Utd", "ko": "2026-12-13T19:00:00Z", "ft": null, "p": {"l": [1, 2], "t": [5, 0], "g": [0, 5]}},
+    {"id": "palace-manutd", "h": "Palace", "a": "Man Utd", "ko": "2026-12-13T19:00:00Z", "ft": [2, 1], "p": {"l": [1, 2], "t": [5, 0], "g": [0, 5]}},
     {"id": "hull-spurs", "h": "Hull", "a": "Spurs", "ko": "2026-12-14T20:00:00Z", "ft": null, "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}}
   ]}
  ]
