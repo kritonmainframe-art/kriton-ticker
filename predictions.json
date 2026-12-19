@@ -63,11 +63,11 @@
     {"id": "hull-spurs", "h": "Hull", "a": "Spurs", "ko": "2026-12-14T20:00:00Z", "ft": [2, 0], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}}
   ]},
   {"gw": 16, "guest": "Rudolph", "games": [
-    {"id": "brentford-newcastle", "h": "Brentford", "a": "Newcastle", "ko": "2026-12-19T12:30:00Z", "ft": null, "p": {"l": [2, 1], "t": [0, 2], "g": [1, 1]}},
-    {"id": "bournemouth-coventry", "h": "Bournemouth", "a": "Coventry", "ko": "2026-12-19T15:00:00Z", "ft": null, "p": {"l": [2, 0], "t": [0, 1], "g": [3, 0]}},
-    {"id": "leeds-fulham", "h": "Leeds", "a": "Fulham", "ko": "2026-12-19T15:00:00Z", "ft": null, "p": {"l": [2, 0], "t": [1, 2], "g": [1, 0]}},
-    {"id": "mancity-hull", "h": "Man City", "a": "Hull", "ko": "2026-12-19T15:00:00Z", "ft": null, "p": {"l": [0, 3], "t": [5, 0], "g": [1, 2]}},
-    {"id": "liverpool-spurs", "h": "Liverpool", "a": "Spurs", "ko": "2026-12-19T17:30:00Z", "ft": null, "p": {"l": [2, 1], "t": [0, 3], "g": [2, 2]}},
+    {"id": "brentford-newcastle", "h": "Brentford", "a": "Newcastle", "ko": "2026-12-19T12:30:00Z", "ft": [1, 4], "p": {"l": [2, 1], "t": [0, 2], "g": [1, 1]}},
+    {"id": "bournemouth-coventry", "h": "Bournemouth", "a": "Coventry", "ko": "2026-12-19T15:00:00Z", "ft": [1, 1], "p": {"l": [2, 0], "t": [0, 1], "g": [3, 0]}},
+    {"id": "leeds-fulham", "h": "Leeds", "a": "Fulham", "ko": "2026-12-19T15:00:00Z", "ft": [3, 0], "p": {"l": [2, 0], "t": [1, 2], "g": [1, 0]}},
+    {"id": "mancity-hull", "h": "Man City", "a": "Hull", "ko": "2026-12-19T15:00:00Z", "ft": [2, 1], "p": {"l": [0, 3], "t": [5, 0], "g": [1, 2]}},
+    {"id": "liverpool-spurs", "h": "Liverpool", "a": "Spurs", "ko": "2026-12-19T17:30:00Z", "ft": [2, 1], "p": {"l": [2, 1], "t": [0, 3], "g": [2, 2]}},
     {"id": "brighton-ipswich", "h": "Brighton", "a": "Ipswich", "ko": "2026-12-20T14:00:00Z", "ft": null, "p": {"l": [2, 0], "t": [0, 1], "g": [3, 1]}},
     {"id": "forest-everton", "h": "Forest", "a": "Everton", "ko": "2026-12-20T14:00:00Z", "ft": null, "p": {"l": [1, 1], "t": [0, 2], "g": [1, 0]}},
     {"id": "sunderland-palace", "h": "Sunderland", "a": "Palace", "ko": "2026-12-20T14:00:00Z", "ft": null, "p": {"l": [1, 1], "t": [2, 2], "g": [1, 0]}},
