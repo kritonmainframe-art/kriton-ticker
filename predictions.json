@@ -50,7 +50,7 @@
     {"id": "newcastle-sunderland", "h": "Newcastle", "a": "Sunderland", "ft": [0, 1], "p": {"l": [2, 0], "t": [1, 0], "g": [2, 1]}},
     {"id": "spurs-arsenal", "h": "Spurs", "a": "Arsenal", "ft": [1, 1], "p": {"l": [1, 2], "t": [2, 0], "g": [0, 5]}}
   ]},
-  {"gw": 15, "guest": "Slabhead", "games": [
+  {"gw": 15, "guest": "Slabhead", "loops": ["loops/gw15", "loops/gw15-guest"], "games": [
     {"id": "fulham-brentford", "h": "Fulham", "a": "Brentford", "ko": "2026-12-12T15:00:00Z", "ft": [0, 2], "p": {"l": [1, 1], "t": [3, 0], "g": [1, 0]}},
     {"id": "ipswich-newcastle", "h": "Ipswich", "a": "Newcastle", "ko": "2026-12-12T15:00:00Z", "ft": [0, 3], "p": {"l": [1, 2], "t": [2, 1], "g": [0, 2]}},
     {"id": "liverpool-leeds", "h": "Liverpool", "a": "Leeds", "ko": "2026-12-12T15:00:00Z", "ft": [0, 0], "p": {"l": [2, 1], "t": [0, 4], "g": [0, 0]}},
@@ -62,7 +62,7 @@
     {"id": "palace-manutd", "h": "Palace", "a": "Man Utd", "ko": "2026-12-13T19:00:00Z", "ft": [2, 1], "p": {"l": [1, 2], "t": [5, 0], "g": [0, 5]}},
     {"id": "hull-spurs", "h": "Hull", "a": "Spurs", "ko": "2026-12-14T20:00:00Z", "ft": [2, 0], "p": {"l": [1, 2], "t": [2, 0], "g": [1, 1]}}
   ]},
-  {"gw": 16, "guest": "Rudolph", "games": [
+  {"gw": 16, "guest": "Rudolph", "loops": ["loops/gw16", "loops/gw16-guest"], "games": [
     {"id": "brentford-newcastle", "h": "Brentford", "a": "Newcastle", "ko": "2026-12-19T12:30:00Z", "ft": [1, 4], "p": {"l": [2, 1], "t": [0, 2], "g": [1, 1]}},
     {"id": "bournemouth-coventry", "h": "Bournemouth", "a": "Coventry", "ko": "2026-12-19T15:00:00Z", "ft": [1, 1], "p": {"l": [2, 0], "t": [0, 1], "g": [3, 0]}},
     {"id": "leeds-fulham", "h": "Leeds", "a": "Fulham", "ko": "2026-12-19T15:00:00Z", "ft": [3, 0], "p": {"l": [2, 0], "t": [1, 2], "g": [1, 0]}},
