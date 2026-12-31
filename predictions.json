@@ -98,17 +98,17 @@
     {"id": "villa-liverpool", "h": "Villa", "a": "Liverpool", "ko": "2026-12-30T20:15:00Z", "ft": [2, 5], "p": {"l": [1, 1], "t": [4, 0], "g": [2, 1]}},
     {"id": "ipswich-chelsea", "h": "Ipswich", "a": "Chelsea", "ko": "2026-12-30T20:15:00Z", "ft": [0, 4], "p": {"l": [0, 2], "t": [2, 2], "g": [0, 4]}}
   ]},
-  {"gw": 19, "guest": null, "loops": ["loops/gw19", "loops/gw19-guest"], "games": [
-    {"id": "leeds-everton", "h": "Leeds", "a": "Everton", "ko": "2027-01-01T20:00:00Z", "ft": null, "p": null},
-    {"id": "brighton-manutd", "h": "Brighton", "a": "Man Utd", "ko": "2027-01-02T12:30:00Z", "ft": null, "p": null},
-    {"id": "arsenal-ipswich", "h": "Arsenal", "a": "Ipswich", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
-    {"id": "brentford-palace", "h": "Brentford", "a": "Palace", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
-    {"id": "liverpool-coventry", "h": "Liverpool", "a": "Coventry", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
-    {"id": "forest-fulham", "h": "Forest", "a": "Fulham", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
-    {"id": "sunderland-hull", "h": "Sunderland", "a": "Hull", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
-    {"id": "bournemouth-villa", "h": "Bournemouth", "a": "Villa", "ko": "2027-01-02T17:30:00Z", "ft": null, "p": null},
-    {"id": "chelsea-newcastle", "h": "Chelsea", "a": "Newcastle", "ko": "2027-01-03T14:00:00Z", "ft": null, "p": null},
-    {"id": "mancity-spurs", "h": "Man City", "a": "Spurs", "ko": "2027-01-03T16:30:00Z", "ft": null, "p": null}
+  {"gw": 19, "guest": "Arsenal Bottle", "loops": ["loops/gw19", "loops/gw19-guest"], "games": [
+    {"id": "leeds-everton", "h": "Leeds", "a": "Everton", "ko": "2027-01-01T20:00:00Z", "ft": null, "p": {"l": [2, 1], "t": [1, 2], "g": [1, 1]}},
+    {"id": "brighton-manutd", "h": "Brighton", "a": "Man Utd", "ko": "2027-01-02T12:30:00Z", "ft": null, "p": {"l": [3, 1], "t": [7, 0], "g": [2, 2]}},
+    {"id": "arsenal-ipswich", "h": "Arsenal", "a": "Ipswich", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": {"l": [3, 0], "t": [0, 1], "g": [3, 3]}},
+    {"id": "brentford-palace", "h": "Brentford", "a": "Palace", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": {"l": [2, 1], "t": [2, 0], "g": [0, 0]}},
+    {"id": "liverpool-coventry", "h": "Liverpool", "a": "Coventry", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": {"l": [2, 0], "t": [1, 4], "g": [1, 1]}},
+    {"id": "forest-fulham", "h": "Forest", "a": "Fulham", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": {"l": [1, 1], "t": [3, 0], "g": [2, 2]}},
+    {"id": "sunderland-hull", "h": "Sunderland", "a": "Hull", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": {"l": [1, 1], "t": [0, 2], "g": [0, 0]}},
+    {"id": "bournemouth-villa", "h": "Bournemouth", "a": "Villa", "ko": "2027-01-02T17:30:00Z", "ft": null, "p": {"l": [1, 2], "t": [3, 1], "g": [1, 1]}},
+    {"id": "chelsea-newcastle", "h": "Chelsea", "a": "Newcastle", "ko": "2027-01-03T14:00:00Z", "ft": null, "p": {"l": [2, 1], "t": [1, 3], "g": [2, 2]}},
+    {"id": "mancity-spurs", "h": "Man City", "a": "Spurs", "ko": "2027-01-03T16:30:00Z", "ft": null, "p": {"l": [0, 4], "t": [5, 0], "g": [2, 2]}}
   ]}
  ]
 }
