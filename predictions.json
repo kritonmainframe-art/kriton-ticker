@@ -74,7 +74,7 @@
     {"id": "arsenal-manutd", "h": "Arsenal", "a": "Man Utd", "ko": "2026-12-20T16:30:00Z", "ft": [3, 2], "p": {"l": [3, 0], "t": [0, 0], "g": [4, 0]}},
     {"id": "chelsea-villa", "h": "Chelsea", "a": "Villa", "ko": "2026-12-21T20:00:00Z", "ft": [0, 2], "p": {"l": [1, 2], "t": [0, 3], "g": [1, 2]}}
   ]},
-  {"gw": 17, "guest": "Spinning Santa", "games": [
+  {"gw": 17, "guest": "Spinning Santa", "loops": ["loops/gw17", "loops/gw17-guest"], "games": [
     {"id": "villa-leeds", "h": "Villa", "a": "Leeds", "ko": "2026-12-26T12:30:00Z", "ft": [2, 0], "p": {"l": [1, 1], "t": [2, 0], "g": [2, 1]}},
     {"id": "everton-sunderland", "h": "Everton", "a": "Sunderland", "ko": "2026-12-26T15:00:00Z", "ft": [0, 2], "p": {"l": [1, 0], "t": [0, 0], "g": [1, 1]}},
     {"id": "fulham-brighton", "h": "Fulham", "a": "Brighton", "ko": "2026-12-26T15:00:00Z", "ft": [0, 4], "p": {"l": [0, 2], "t": [1, 0], "g": [0, 3]}},
@@ -86,7 +86,7 @@
     {"id": "manutd-forest", "h": "Man Utd", "a": "Forest", "ko": "2026-12-27T16:30:00Z", "ft": [2, 0], "p": {"l": [1, 1], "t": [0, 4], "g": [1, 0]}},
     {"id": "palace-arsenal", "h": "Palace", "a": "Arsenal", "ko": "2026-12-27T19:00:00Z", "ft": [1, 1], "p": {"l": [0, 2], "t": [2, 1], "g": [0, 3]}}
   ]},
-  {"gw": 18, "guest": "Frank Lamp", "games": [
+  {"gw": 18, "guest": "Frank Lamp", "loops": ["loops/gw18", "loops/gw18-guest"], "games": [
     {"id": "spurs-brighton", "h": "Spurs", "a": "Brighton", "ko": "2026-12-29T19:30:00Z", "ft": [1, 1], "p": {"l": [1, 2], "t": [3, 1], "g": [2, 2]}},
     {"id": "hull-leeds", "h": "Hull", "a": "Leeds", "ko": "2026-12-29T19:30:00Z", "ft": [0, 5], "p": {"l": [1, 1], "t": [2, 1], "g": [0, 1]}},
     {"id": "everton-mancity", "h": "Everton", "a": "Man City", "ko": "2026-12-29T20:15:00Z", "ft": [0, 0], "p": {"l": [5, 0], "t": [0, 4], "g": [2, 0]}},
@@ -98,7 +98,7 @@
     {"id": "villa-liverpool", "h": "Villa", "a": "Liverpool", "ko": "2026-12-30T20:15:00Z", "ft": [2, 5], "p": {"l": [1, 1], "t": [4, 0], "g": [2, 1]}},
     {"id": "ipswich-chelsea", "h": "Ipswich", "a": "Chelsea", "ko": "2026-12-30T20:15:00Z", "ft": [0, 4], "p": {"l": [0, 2], "t": [2, 2], "g": [0, 4]}}
   ]},
-  {"gw": 19, "guest": null, "games": [
+  {"gw": 19, "guest": null, "loops": ["loops/gw19", "loops/gw19-guest"], "games": [
     {"id": "leeds-everton", "h": "Leeds", "a": "Everton", "ko": "2027-01-01T20:00:00Z", "ft": null, "p": null},
     {"id": "brighton-manutd", "h": "Brighton", "a": "Man Utd", "ko": "2027-01-02T12:30:00Z", "ft": null, "p": null},
     {"id": "arsenal-ipswich", "h": "Arsenal", "a": "Ipswich", "ko": "2027-01-02T15:00:00Z", "ft": null, "p": null},
